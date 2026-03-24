@@ -1,0 +1,25 @@
+# 敏感配置文件
+config.json
+*.env
+.env.*
+
+# 输出文件
+output/
+*.json
+!package.json
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# 原始数据
+raw_data/
+data/
